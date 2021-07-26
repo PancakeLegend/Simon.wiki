@@ -46,6 +46,6 @@ A workbench or something to protect your table (a wooden chopping block is fine)
 
 Side cutters
 
-![Tools](https://github.com/PancakeLegend/Stylophone/blob/main/Wiki%20Resources/Tools.jpg)
+![Tools](https://raw.githubusercontent.com/PancakeLegend/Simon/main/Wiki%20Resources/Tools.jpg)
 
 # Let's get started!
