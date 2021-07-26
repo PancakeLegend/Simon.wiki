@@ -50,6 +50,20 @@ Side cutters
 
 # Let's get started!
 
+## Resistors
+
+Bend the legs of the resistors and insert them into the holes for R1 - R4
+
+After inserting each resistor, flip the board over and bend the legs out slightly to keep it in place.
+
+After soldering, cut off the legs with your side cutters.
+
+## Tactile switches
+
+Before inserting the switches, make sure the legs aren't unevenly bent. When you insert them into the board they will click in place, this may require a little force. Make sure that all of the legs protrude through to the other side.
+
+Solder all of the solder points for all of the 4 switches.
+
 ## Speaker
 
 LS1 - Make sure the + on the plastic case and on [the bottom](https://raw.githubusercontent.com/PancakeLegend/Simon/main/Wiki%20Resources/Speaker.jpg) of the speaker aligns with the + on the board. You got this.
