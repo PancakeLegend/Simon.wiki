@@ -50,7 +50,11 @@ Side cutters
 
 # Let's get started!
 
+## Speaker
 
+Make sure the + on the plastic case and on [the bottom](https://raw.githubusercontent.com/PancakeLegend/Simon/main/Wiki%20Resources/Speaker.jpg) of the speaker aligns with the + on the board. You got this.
+
+![Speaker](https://github.com/PancakeLegend/Simon/blob/main/Wiki%20Resources/Speaker-Case.jpg)
 
 ## Capacitor
 
