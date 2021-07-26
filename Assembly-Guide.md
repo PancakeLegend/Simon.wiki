@@ -32,7 +32,7 @@ ATTiny85 microcontroller
 
 Jumper header and connector
 
-![Kit Contents](https://github.com/PancakeLegend/Stylophone/blob/main/Wiki%20Resources/Kit-Contents.jpg)
+![Kit Contents](https://raw.githubusercontent.com/PancakeLegend/Simon/main/Wiki%20Resources/Kit.jpg)
 
 ## Required tools
 
