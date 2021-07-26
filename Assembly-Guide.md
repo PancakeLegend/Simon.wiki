@@ -1,0 +1,51 @@
+So you've got a bag full of parts in front of you and want to turn it into something fun? It looks like you're in the right place! Let's guide you through the assembly process. Please read the entire guide before starting.
+
+### Assembly time: 30-45 minutes
+
+![Stylophone](https://github.com)
+
+## Assumed knowledge
+
+If you haven't soldered before, don't worry. While it would be helpful if you have some experience, there's no reason why this can't be a great first soldering project. 
+
+There's nothing tricky here, so any basic through-hole soldering tutorial will have you covered. [Here's a good one.](https://www.youtube.com/watch?v=DJH7VLGJ4fs)
+
+## Safety
+
+Wear protective glasses when soldering and cutting the legs of components. The legs can fly off unexpectedly when you snip them!
+
+Button batteries can be very harmful if swallowed. Keep this device (and its battery) safe from small children and animals.
+
+## In the kit
+
+Simon v1-1 circuit board (PCB)
+
+4x 10mm LEDs, 4x 12mm tactile switches, 4x 680Ω resistors
+
+Speaker, 10v 100uf Capacitor
+
+CR2032 Battery holder
+
+ATTiny85 microcontroller
+
+8-pin programming header (optional)
+
+Jumper header and connector
+
+![Kit Contents](https://github.com/PancakeLegend/Stylophone/blob/main/Wiki%20Resources/Kit-Contents.jpg)
+
+## Required tools
+
+Soldering iron
+- Solder
+- Wet sponge / brass wool
+- Safety glasses
+- Exhaust fan
+
+A workbench or something to protect your table (a wooden chopping block is fine).
+
+Side cutters
+
+![Tools](https://github.com/PancakeLegend/Stylophone/blob/main/Wiki%20Resources/Tools.jpg)
+
+# Let's get started!
