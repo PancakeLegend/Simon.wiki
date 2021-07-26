@@ -2,7 +2,7 @@ So you've got a bag full of parts in front of you and want to turn it into somet
 
 ### Assembly time: 30-45 minutes
 
-![Stylophone](https://github.com)
+![Simon](https://raw.githubusercontent.com/PancakeLegend/Simon/main/Wiki%20Resources/Kit.jpg)
 
 ## Assumed knowledge
 
