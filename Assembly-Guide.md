@@ -70,7 +70,7 @@ LS1 - Make sure the + on the plastic case and on [the bottom](https://raw.github
 
 ## Capacitor
 
-C1 is an aluminium electrolytic capacitor. This capacitor has a polarity. **It is important that this component is inserted the right way around.** One of its legs will be longer than the other one, this is the anode (+). Make sure that you insert the capacitor in the correct orientation.
+C1 is an aluminium electrolytic capacitor. This component has a polarity, **it is important that this component is inserted the right way around.** One of its legs will be longer than the other one, this is the anode (+). Make sure that you insert the capacitor in the correct orientation.
 
 ![Electrolytic Capacitor](https://github.com/PancakeLegend/Simon/blob/main/Wiki%20Resources/Capacitor-Annotate.jpg)
 
