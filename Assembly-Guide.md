@@ -20,17 +20,15 @@ Button batteries can be very harmful if swallowed. Keep this device (and its bat
 
 Simon v1-1 circuit board (PCB)
 
+Speaker, 10v 100uf Capacitor, CR2032 Battery holder
+
 4x 10mm LEDs, 4x 12mm tactile switches, 4x 680Ω resistors
-
-Speaker, 10v 100uf Capacitor
-
-CR2032 Battery holder
 
 ATTiny85 microcontroller
 
 8-pin programming header (optional)
 
-Jumper header and connector
+Header, Jumper
 
 ![Kit Contents](https://raw.githubusercontent.com/PancakeLegend/Simon/main/Wiki%20Resources/Kit-Contents.jpg)
 
