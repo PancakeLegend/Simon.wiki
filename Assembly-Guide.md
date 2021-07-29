@@ -64,7 +64,7 @@ Solder all of the solder points for all of the 4 switches.
 
 ## Speaker
 
-LS1 - Make sure the + on the plastic case and on [the bottom](https://raw.githubusercontent.com/PancakeLegend/Simon/main/Wiki%20Resources/Speaker.jpg) of the speaker aligns with the + on the board. You got this.
+LS1 - Make sure the + on the plastic case and on [the bottom](https://raw.githubusercontent.com/PancakeLegend/Simon/main/Wiki%20Resources/Speaker.jpg) of the speaker aligns with the + on the board.
 
 ![Speaker](https://github.com/PancakeLegend/Simon/blob/main/Wiki%20Resources/Speaker-Case.jpg)
 
