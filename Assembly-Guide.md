@@ -58,7 +58,13 @@ After soldering, cut off the legs with your side cutters.
 
 ## Tactile switches
 
-Before inserting the switches, make sure the legs aren't unevenly bent. When you insert them into the board they will click in place, this may require a little force. Make sure that all of the legs protrude through to the other side.
+Before inserting the switches, check that the legs aren't unevenly bent. Locate the tips of the pins in the holes before pushing the switch in, this may require a little force.
+
+![Switch Position](https://raw.githubusercontent.com/PancakeLegend/Simon/main/Wiki%20Resources/Switch-Locate.jpg)
+
+Make sure that all of the legs protrude through to the other side before soldering.
+
+![Switch Position](https://raw.githubusercontent.com/PancakeLegend/Simon/main/Wiki%20Resources/Switch-Bottom.jpg)
 
 Solder all of the solder points for all of the 4 switches.
 
@@ -79,9 +85,13 @@ Solder the capacitor in place then cut the legs with the side cutters.
 
 ## LEDs
 
-The LEDs also have a polarity. It's important to make sure that the short leg goes into the square hole when inserting these components.
-
 ![LED](https://raw.githubusercontent.com/PancakeLegend/Simon/main/Wiki%20Resources/LED-Annotate.jpg)
+
+The LEDs also have a polarity. It's important to make sure that the short leg goes into the square hole when inserting these components.
 
 Solder then trim the legs.
 
+
+## Battery Holder
+
+Use the outline of the footprint to orientate the battery holder correctly. The legs can get a bit bent in transit, you may need to straighten them so they fit into the holes.
