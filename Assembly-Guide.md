@@ -75,3 +75,13 @@ C1 is an aluminium electrolytic capacitor. This component has a polarity, **it i
 ![Electrolytic Capacitor](https://github.com/PancakeLegend/Simon/blob/main/Wiki%20Resources/Capacitor-Annotate.jpg)
 
 Solder the capacitor in place then cut the legs with the side cutters.
+
+
+## LEDs
+
+The LEDs also have a polarity. It's important to make sure that the short leg goes into the square hole when inserting these components.
+
+![LED](https://raw.githubusercontent.com/PancakeLegend/Simon/main/Wiki%20Resources/LED-Annotate.jpg)
+
+Solder then trim the legs.
+
