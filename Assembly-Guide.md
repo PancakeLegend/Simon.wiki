@@ -52,9 +52,9 @@ Side cutters
 
 Bend the legs of the resistors and insert them into the holes for R1 - R4
 
-After inserting each resistor, flip the board over and bend the legs out slightly to keep it in place.
+![Resistors](https://raw.githubusercontent.com/PancakeLegend/Simon/main/Wiki%20Resources/Resistor.jpg)
 
-After soldering, cut off the legs with your side cutters.
+After inserting all the resistors, flip the board over and solder the legs. Cut off the legs with your side cutters.
 
 ## Tactile switches
 
@@ -67,6 +67,10 @@ Make sure that all of the legs protrude through to the other side before solderi
 ![Switch Position](https://raw.githubusercontent.com/PancakeLegend/Simon/main/Wiki%20Resources/Switch-Bottom.jpg)
 
 Solder all of the solder points for all of the 4 switches.
+
+## ATTiny85
+
+Words.
 
 ## Speaker
 
