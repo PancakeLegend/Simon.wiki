@@ -28,7 +28,7 @@ ATTiny85 microcontroller
 
 8-pin programming header (optional)
 
-Header, Jumper
+Header, Jumper, Reset Button
 
 ![Kit Contents](https://raw.githubusercontent.com/PancakeLegend/Simon/main/Wiki%20Resources/Kit-Contents.jpg)
 
