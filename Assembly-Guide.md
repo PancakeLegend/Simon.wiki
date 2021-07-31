@@ -72,6 +72,13 @@ Solder all of the solder points for all of the 4 switches.
 
 Words.
 
+
+## Reset Button
+
+![Reset Button](https://raw.githubusercontent.com/PancakeLegend/Simon/main/Wiki%20Resources/Reset-Button.jpg)
+
+Insert and then solder the reset button in the same way as the tactile switches.
+
 ## Speaker
 
 LS1 - Make sure the + on the plastic case and on [the bottom](https://raw.githubusercontent.com/PancakeLegend/Simon/main/Wiki%20Resources/Speaker.jpg) of the speaker aligns with the + on the board.
