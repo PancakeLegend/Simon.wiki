@@ -114,7 +114,9 @@ The jumper pins are an optional component, or rather they represent a choice. If
 
 ![Jumper Pins](https://raw.githubusercontent.com/PancakeLegend/Simon/main/Wiki%20Resources/Jumper-Pins.jpg)
 
-If you choose to include the jumper pins, add the jumper connector after soldering.
+Don't solder both pins at once. Keeping the pins upright when soldering can be tricky. You can use some blu-tak to keep them in place. After soldering the first pin, check that the jumper header is straight and upright, if not, you can re-wet the solder and straighten the pins - then solder the other. 
+
+If you choose to include the jumper pins, add the jumper connector after soldering. 
 
 ![Jumper Pads](https://raw.githubusercontent.com/PancakeLegend/Simon/main/Wiki%20Resources/Jumper-Pads.jpg)
 
