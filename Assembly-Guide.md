@@ -99,3 +99,14 @@ Solder then trim the legs.
 ## Battery Holder
 
 Use the outline of the footprint to orientate the battery holder correctly. The legs can get a bit bent in transit, you may need to straighten them so they fit into the holes.
+
+
+## Jumper
+
+The jumper pins are an optional component, or rather they represent a choice. If you never plan on reprogramming the ATTiny85, instead of including the jumper pins, you can instead bridge the pads of J2 with a blob of solder. The reason for this jumper is that LEDs 3 and 4 are connected to pins of the ATTiny85 that are required for reprogramming. The J1 jumper gives you a way to disconnect them during the reprogramming process, the J2 solder bridge alternatively permanently connects that part of the circuit.
+
+![Jumper Pins](https://raw.githubusercontent.com/PancakeLegend/Simon/main/Wiki%20Resources/Jumper-Pins.jpg)
+
+![Jumper Pads](https://raw.githubusercontent.com/PancakeLegend/Simon/main/Wiki%20Resources/Jumper-Pads.jpg)
+
+
