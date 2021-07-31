@@ -98,7 +98,7 @@ Solder the capacitor in place then cut the legs with the side cutters.
 
 ![LED](https://raw.githubusercontent.com/PancakeLegend/Simon/main/Wiki%20Resources/LED-Annotate.jpg)
 
-The LEDs also have a polarity. It's important to make sure that the short leg goes into the square hole when inserting these components.
+The LEDs also have a polarity. It's important to make sure that the short leg goes into the hole with the square pad when inserting these components.
 
 Solder then trim the legs.
 
