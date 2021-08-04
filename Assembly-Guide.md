@@ -91,6 +91,8 @@ C1 is an aluminium electrolytic capacitor. This component has a polarity, **it i
 
 ![Electrolytic Capacitor](https://github.com/PancakeLegend/Simon/blob/main/Wiki%20Resources/Capacitor-Annotate.jpg)
 
+![Capacitor Footprint](https://raw.githubusercontent.com/PancakeLegend/Simon/main/Wiki%20Resources/Capacitor-Footprint.jpg)
+
 Solder the capacitor in place then cut the legs with the side cutters.
 
 
