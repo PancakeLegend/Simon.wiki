@@ -122,4 +122,8 @@ If you choose to include the jumper pins, add the jumper connector after solderi
 
 ![Jumper Pads](https://raw.githubusercontent.com/PancakeLegend/Simon/main/Wiki%20Resources/Jumper-Pads.jpg)
 
+## Battery Holder
+
+Use the outline of the footprint to orientate the battery holder correctly, then solder the CR2032 battery holder in place.
+
 
