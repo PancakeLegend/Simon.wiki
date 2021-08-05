@@ -58,7 +58,7 @@ After inserting all the resistors, flip the board over and solder the legs. Cut 
 
 ## Tactile switches
 
-Before inserting the switches, check that the legs aren't unevenly bent. Locate the tips of the pins in the holes before pushing the switch in, this may require a little force.
+Before inserting the switches, check that the legs aren't unevenly bent. Locate the tips of the pins in the holes before pushing the switch all the way in, this may require a little force.
 
 ![Switch Position](https://raw.githubusercontent.com/PancakeLegend/Simon/main/Wiki%20Resources/Switch-Locate.jpg)
 
