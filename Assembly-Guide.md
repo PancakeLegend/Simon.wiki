@@ -128,4 +128,8 @@ If you choose to include the jumper pins, put the jumper connector on the pins a
 
 Use the outline of the footprint to orientate the battery holder correctly, then solder the CR2032 battery holder in place.
 
+![Battery](https://github.com/PancakeLegend/Simon/blob/main/Wiki%20Resources/Battery.jpg?raw=true)
+
+
+
 
