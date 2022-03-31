@@ -10,4 +10,8 @@ While typically this game has 4 different coloured lights, for a few good reason
 
 To start the game, press the smaller reset button.
 
+## Credit
+
+Based on the [ATTiny13 Simon game](https://hackaday.io/project/18952-simon-game-with-attiny13) by Vojtěch Procházka
+
 
