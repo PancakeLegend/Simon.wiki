@@ -70,7 +70,9 @@ Solder all of the solder points for all of the 4 switches.
 
 ## ATTiny85
 
-Words.
+Insert the ATTiny85 making sure that the locating notch is on the same side as the notch on the footprint. Solder all 8 pins from the other side.
+
+ATTN Andrew: New photo needed without jumper in place.
 
 ![ATTiny85](https://github.com/PancakeLegend/Simon/blob/main/Wiki%20Resources/ATTiny85-Arrows.jpg?raw=true)
 
