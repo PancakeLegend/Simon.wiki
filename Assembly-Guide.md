@@ -130,6 +130,10 @@ Use the outline of the footprint to orientate the battery holder correctly, then
 
 ![Battery](https://github.com/PancakeLegend/Simon/blob/main/Wiki%20Resources/Battery.jpg?raw=true)
 
+## Play the game!
+
+Insert a CR2032 battery and press the reset button the start the game. [Play!](https://github.com/PancakeLegend/Simon/wiki#how-to-play)
+
 
 
 
