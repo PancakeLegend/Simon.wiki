@@ -10,7 +10,7 @@ While typically this game has 4 different coloured lights, for a few good reason
 
 To start the game, press the smaller reset button.
 
-## Credit
+# Credit
 
 
 [![CC-BY-NC-SA](https://raw.githubusercontent.com/PancakeLegend/Simon/main/Wiki%20Resources/CC-BY-NC-SA.png)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
