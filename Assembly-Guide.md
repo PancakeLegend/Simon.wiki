@@ -111,6 +111,8 @@ Solder then trim the legs.
 
 Use the outline of the footprint to orientate the battery holder correctly. The legs can get a bit bent in transit, you may need to straighten them so they fit into the holes.
 
+![Battery](https://github.com/PancakeLegend/Simon/blob/main/Wiki%20Resources/Battery.jpg?raw=true)
+
 
 ## Jumper
 
@@ -123,12 +125,6 @@ Don't solder both pins at once. Keeping the pins upright when soldering can be t
 If you choose to include the jumper pins, put the jumper connector on the pins after soldering. 
 
 ![Jumper Pads](https://raw.githubusercontent.com/PancakeLegend/Simon/main/Wiki%20Resources/Jumper-Pads.jpg)
-
-## Battery Holder
-
-Use the outline of the footprint to orientate the battery holder correctly, then solder the CR2032 battery holder in place.
-
-![Battery](https://github.com/PancakeLegend/Simon/blob/main/Wiki%20Resources/Battery.jpg?raw=true)
 
 ## Congratulations!
 
