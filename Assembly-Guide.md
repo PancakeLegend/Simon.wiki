@@ -72,6 +72,8 @@ Solder all of the solder points for all of the 4 switches.
 
 Words.
 
+![ATTiny85](https://github.com/PancakeLegend/Simon/blob/main/Wiki%20Resources/ATTiny85-Arrows.jpg?raw=true)
+
 
 ## Reset Button
 
