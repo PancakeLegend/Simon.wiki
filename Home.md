@@ -11,6 +11,13 @@ While typically this game has 4 different coloured lights, for a few good reason
 To start the game, press the smaller reset button.
 
 
+# Sketch.ino
+
+Here's a [sketch.ino version of the game](https://wokwi.com/projects/329796957521314387
+) created by [@Geekscape](https://github.com/geekscape)
+
+
+
 # Credit
 
 [![CC-BY-NC-SA](https://raw.githubusercontent.com/PancakeLegend/Simon/main/Wiki%20Resources/CC-BY-NC-SA.png)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
