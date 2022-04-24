@@ -14,7 +14,7 @@ To start the game, press the smaller reset button.
 # Sketch.ino
 
 Here's a [sketch.ino version of the game](https://wokwi.com/projects/329796957521314387
-) created by [@Geekscape](https://github.com/geekscape)
+) created by [@Geekscape](https://github.com/geekscape). Only slight modifications of the code were made to adapt it.
 
 
 
