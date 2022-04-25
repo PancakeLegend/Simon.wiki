@@ -66,7 +66,7 @@ Make sure that all of the legs protrude through to the other side before solderi
 
 ![Switch Position](https://raw.githubusercontent.com/PancakeLegend/Simon/main/Wiki%20Resources/Switch-Bottom.jpg)
 
-Solder all of the solder points for all of the 4 switches.
+Solder all of the solder points for all of the 4 large switches.
 
 ## ATTiny85
 
