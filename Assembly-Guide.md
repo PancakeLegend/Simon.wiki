@@ -70,7 +70,7 @@ Solder all of the solder points for all of the 4 switches.
 
 ## ATTiny85
 
-Check the pins are straight before inserting the ATTiny85. Make sure that the locating notch is on the same side as the notch on the footprint. Update: Since this original prototype, the new batch of ATTiny85s has [a locating dot instead of the notch](https://github.com/PancakeLegend/Simon/blob/main/Wiki%20Resources/ATTiny85_ReferenceDot.jpg?raw=true). The dot should be on the same side as the notch. Don't be concerned that it looks a little different.   
+Check the pins are straight before inserting the ATTiny85. Make sure that the locating notch is on the same side as the notch on the footprint. Update: The new batch of ATTiny85s has [a reference dot instead of the notch](https://github.com/PancakeLegend/Simon/blob/main/Wiki%20Resources/ATTiny85_ReferenceDot.jpg?raw=true). The dot should be on the same side as the notch as shown in the picture. Don't be concerned that it looks a little different.   
 
 ![ATTiny85](https://github.com/PancakeLegend/Simon/blob/main/Wiki%20Resources/ATTiny85-Arrows.jpg?raw=true)
 
