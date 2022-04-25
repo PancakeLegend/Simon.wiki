@@ -54,7 +54,7 @@ Bend the legs of the resistors and insert them into the holes for R1 - R4
 
 ![Resistors](https://raw.githubusercontent.com/PancakeLegend/Simon/main/Wiki%20Resources/Resistor.jpg)
 
-After inserting all the resistors, flip the board over and solder the legs. Cut off the legs with your side cutters.
+After inserting all the resistors, flip the board over and solder the legs. Cut off the legs with your side cutters after soldering.
 
 ## Tactile switches
 
