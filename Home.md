@@ -21,6 +21,6 @@ Here's a [sketch.ino version of the game](https://wokwi.com/projects/32979695752
 
 Based on the [ATTiny13 Simon game](https://hackaday.io/project/18952-simon-game-with-attiny13) by Vojtěch Procházka
 
-Code was adapted for ATTiny85 by @Geekscape and [available here](https://github.com/geekscape/attiny_snowball_projects).
+Code was adapted for ATTiny85 by @Geekscape and is [available here](https://github.com/geekscape/attiny_snowball_projects).
 
 
