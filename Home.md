@@ -10,6 +10,10 @@ While typically this game has 4 different coloured lights, for a few good reason
 
 To start the game, press the smaller reset button.
 
+# Firmware 
+
+Code was adapted for ATTiny85 by @Geekscape and is [available here](https://github.com/geekscape/attiny_snowball_projects).
+
 # Sketch.ino
 
 Here's a [sketch.ino version of the game](https://wokwi.com/projects/329796957521314387
@@ -20,7 +24,5 @@ Here's a [sketch.ino version of the game](https://wokwi.com/projects/32979695752
 [![CC-BY-NC-SA](https://raw.githubusercontent.com/PancakeLegend/Simon/main/Wiki%20Resources/CC-BY-NC-SA.png)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
 Based on the [ATTiny13 Simon game](https://hackaday.io/project/18952-simon-game-with-attiny13) by Vojtěch Procházka
-
-Code was adapted for ATTiny85 by @Geekscape and is [available here](https://github.com/geekscape/attiny_snowball_projects).
 
 
