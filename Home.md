@@ -1,4 +1,4 @@
-# [Simon Assembly Guide](https://github.com/PancakeLegend/Simon/wiki/Assembly-Guide)
+# [Simon Memory Game Assembly Guide](https://github.com/PancakeLegend/Simon/wiki/Assembly-Guide)
 
 # How to play
 
